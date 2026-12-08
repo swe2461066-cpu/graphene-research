@@ -1,0 +1,45 @@
+# QE outputs and scratch
+runs/**/tmp/
+*.save/
+*.wfc*
+*.mix*
+# Large raw outputs may be archived separately; preserve references and hashes
+.DS_Store
+.env
+*.key
+
+# Downloaded reference repositories
+references/
+
+# Large computational data (Lab 0)
+# runs/ is ignored except the small, validated LiC6 QE input files (Lab 1).
+runs/*
+!runs/superconductivity/
+runs/superconductivity/*
+!runs/superconductivity/bulk-lic6/
+!runs/superconductivity/mono-lic6/
+!runs/superconductivity/mono-phonon/
+runs/superconductivity/*/*
+!runs/superconductivity/*/*.in
+
+# Generated convergence inputs (contain local absolute paths)
+experiments/
+
+# Python caches
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+*.key
+
+# macOS
+.DS_Store
+
+# OpenClaw agent workspace personal files
+IDENTITY.md
+SOUL.md
+USER.md
