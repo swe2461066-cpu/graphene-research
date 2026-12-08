@@ -8,3 +8,5 @@
 - Band structure / DOS: **Not calculated** (QE not available on this machine).
 
 Related: [[monolayer-lic6]], [[interlayer-state]]
+
+Source: Profeta, Calandra & Mauri, Nature Physics 8, 131 (2012), DOI 10.1038/nphys2181 (Table 1, Fig. 2); reproduction `results/superconductivity/tc-comparison.csv`; inputs `runs/superconductivity/bulk-lic6/` (not run).

@@ -6,3 +6,5 @@ Implemented in `scripts/calculate_tc.py`, tested in `tests/test_tc.py` (10 tests
 Valid only when λ − μ*(1+0.62λ) > 0.
 
 Related: [[superconducting-critical-temperature]], [[electron-phonon-coupling]]
+
+Source: Profeta, Calandra & Mauri, Nature Physics 8, 131 (2012), DOI 10.1038/nphys2181 (μ*, Table 1); code `scripts/calculate_tc.py`, output `results/superconductivity/tc-comparison.csv`.

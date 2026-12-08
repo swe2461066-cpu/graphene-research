@@ -6,3 +6,5 @@
 - Identification plan: `projwfc.x` (Li-s character) + `pp.x` planar average. **Not calculated.**
 
 Related: [[quantum-confinement]], [[monolayer-lic6]]
+
+Source: Profeta, Calandra & Mauri, Nature Physics 8, 131 (2012), DOI 10.1038/nphys2181 (Fig. 3). Planned inputs `runs/superconductivity/mono-lic6/proj.in` (not run).

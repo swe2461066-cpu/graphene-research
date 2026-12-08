@@ -79,6 +79,7 @@ Paper values only: bulk λ = 0.33, monolayer λ = 0.61 (+85 %). CaC6 shows the o
 Human: formed H1–H3, chose the bulk-vs-monolayer comparison, judged every result.
 AI: extracted parameters from the paper, generated inputs/scripts/tests, drafted wiki pages.
 Every number is tagged as Paper, Reference output, Repro, or Not calculated.
+Tooling: the OpenClaw agent `graphene` is reachable through the Telegram bot `@graphene_research_ireedui_bot`. The `karpathy-wiki` skill maintains `wiki/superconductivity/` as Obsidian-linked pages. `python scripts/wiki_lint.py` checks links and sources and reports OK for 13 pages.
 
 ## 14. Future Research
 Run the prepared inputs on Linux/HPC; C6 control supercell; double-sided Li2C6 (paper: λ ≈ 1, Tc 17–18 K); full DFPT/EPC (Level 3).

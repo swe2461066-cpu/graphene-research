@@ -10,3 +10,5 @@
 λ sweep (ω_log 277.8 cm⁻¹): λ 0.8 → 16.9 K, λ 1.0 → 25.9 K. Non-linear growth. [Repro]
 
 Related: [[allen-dynes-formula]], [[research-results]]
+
+Source: Profeta, Calandra & Mauri, Nature Physics 8, 131 (2012), DOI 10.1038/nphys2181 (Table 1); reproduction `results/superconductivity/tc-comparison.csv`, `results/superconductivity/tc-lambda-sweep.csv`.

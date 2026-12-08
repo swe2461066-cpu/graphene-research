@@ -5,3 +5,5 @@
 - Not a universal rule: CaC6 loses coupling going from bulk (λ 0.68) to monolayer (λ 0.40). [Paper]
 
 Related: [[interlayer-state]], [[bulk-lic6]], [[monolayer-lic6]]
+
+Source: Profeta, Calandra & Mauri, Nature Physics 8, 131 (2012), DOI 10.1038/nphys2181 (Fig. 2, Table 1).
