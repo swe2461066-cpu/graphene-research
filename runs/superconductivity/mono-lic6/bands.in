@@ -1,0 +1,39 @@
+&CONTROL
+  calculation = 'bands',
+  prefix = 'lic6',
+  outdir = './tmp',
+  pseudo_dir = '../pseudo',
+  verbosity = 'high',
+/
+&SYSTEM
+  ibrav = 4,
+  A = 4.260000,
+  C = 20.000000,
+  nat = 7,
+  ntyp = 2,
+  ecutwfc = 65.0,
+  ecutrho = 260.0,
+  occupations = 'smearing', smearing = 'mv', degauss = 0.020,
+  nbnd = 24,
+/
+&ELECTRONS
+  conv_thr = 1.0d-9,
+  mixing_beta = 0.4,
+/
+ATOMIC_SPECIES
+C 12.0107 C.pz-hgh.UPF
+Li 6.941 Li.pz-hgh.UPF
+ATOMIC_POSITIONS (crystal)
+C  0.3333333333 0.0000000000 0.5000000000
+C  0.3333333333 0.3333333333 0.5000000000
+C  0.0000000000 0.3333333333 0.5000000000
+C  0.6666666667 0.0000000000 0.5000000000
+C  0.6666666667 0.6666666667 0.5000000000
+C  0.0000000000 0.6666666667 0.5000000000
+Li 0.0000000000 0.0000000000 0.5915000000
+K_POINTS (crystal_b)
+4
+0.0000000000 0.0000000000 0.0 40 ! G
+0.5000000000 0.0000000000 0.0 25 ! M
+0.3333333333 0.3333333333 0.0 45 ! K
+0.0000000000 0.0000000000 0.0 1  ! G
